@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-navy text-offwhite font-sans antialiased;
+    font-feature-settings: "cv11", "ss01";
+  }
+
+  ::selection {
+    background: #e8a33d;
+    color: #0a1a2f;
+  }
+
+  /* Thin, industrial scrollbar */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0a1a2f;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #3a4a5a;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #6b7a8a;
+  }
+}
+
+@layer components {
+  .label-mono {
+    @apply font-mono text-[11px] uppercase tracking-label text-steel-light;
+  }
+
+  .hairline {
+    @apply border-t border-white/10;
+  }
+
+  .section-pad {
+    @apply py-24 md:py-32;
+  }
+}
